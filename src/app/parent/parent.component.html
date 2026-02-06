@@ -1,0 +1,5 @@
+<h2>Parent Component</h2>
+<p>Total Users: {{ state.userCount() }}</p>
+<button (click)="addRandomUser()">Add User</button>
+
+<app-child [users]="state.users()"></app-child>
